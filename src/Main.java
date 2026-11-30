@@ -16,49 +16,50 @@ class Main {
        // servers.remove();
 
 
-        Drink drink1 = new Drink ();
-        drink1.drinkName = "Unicorn Latte";
-        drink1.drinkFlavor = " Strawberry flavor";
+        Drink drink1 = new Drink ("Unicorn Latte");
+        drink1.setDrinkFlavor(" Strawberry flavor");
         drink.add(drink1);
 
-        Drink drink2 = new Drink();
-        drink2.drinkName = " Mermaid cappuccino";
-        drink2.drinkFlavor = "Rum flavor";
+        Drink drink2 = new Drink("Mermaid cappucino");
+        drink2.setDrinkFlavor("Rum flavor");
         drink.add(drink2);
 
 
-        Customer customer1 = new Customer ();
-        customer1.customerName = " Cesia";
+        Customer customer1 = new Customer ("Cesia");
         customers.add(customer1);
-        customer1.drink = drink1;
+        customer1.setDrink(drink1);
 
-        Customer customer2 = new Customer();
-        customer2.customerName = " Elena";
+        Customer customer2 = new Customer(" Elena");
         customer2.sayName();
         //Customer customer = new Customer();
         //customer.customerName ="ALex";
        // customer.sayName();
-        Server server1 = new Server();
+        Server server1 = new Server("Mr. Hernandez");
 //        servers.add()
-       server1.serverName = "Mr. Hernandez";
        servers.add(server1);
 
-       server1.customer = customer1;
-       server1.sayName();
-       server1.takeOrder();
+        //Customer customer = new Customer();
+        //customer.customerName ="ALex";
+        // customer.sayName();
+        Server server2 = new Server("Mr. Reddy");
+//        servers.add()
+        servers.add(server2);
+
+       server2.setCustomer(customer1);
+       server2.sayName();
+       server2.takeOrder();
        customer1.placeOrder();
 
 
-        server1.customer = customer1;
+        server1.setCustomer(customer1);
         server1.prepareOrder();
         customers.add(customer2);
-        customer2.drink = drink2;
+        customer2.setDrink(drink2);
 
-       Server server = new Server();
-       server.serverName = "Mr. Hernandez";
-       server.customer = customer1;
-        customer2.server = server;
-        customer1.server = server;
+       Server server = new Server("Mr. Hernandez");
+       server.setCustomer(customer1);
+        customer2.setServer(server);
+        customer1.setServer(server);
 
         Customer custumer = customers.get(0);
 
@@ -69,13 +70,13 @@ class Main {
         //drink1.drinkFlavor = "Strawberry";
        // drink1.custumerOrder();
 
-        customer1.server = server;
+        customer1.setServer(server);
 
 
-        server.customer = customer1;
+        server.setCustomer(customer1);
         server.takeOrder();
         customer1.placeOrder();
-        server.customer = customer1;
+        server.setCustomer(customer1);
         server.prepareOrder();
         //drink1.drinkGiven();
         server1.announceOrder();
