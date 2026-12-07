@@ -82,6 +82,7 @@ class Main {
         server1.announceOrder();
         drink1.custumerOrder();
         server1.argueOrder();
+        customer1.leaveStore();
         server1.leaveStore();
     }
 

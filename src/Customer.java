@@ -1,4 +1,4 @@
-public class Customer {
+public class Customer extends InStore{
     // Fields
     private String customerName;
     private boolean hasOrdered;
