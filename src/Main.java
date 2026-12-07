@@ -32,7 +32,8 @@ class Main {
         Customer customer2 = new Customer(" Elena");
         customer2.sayName();
 
-        Server server1 = new Server("Mr. Hernandez");
+        Server server1 = new Server("Mr.Hernandez");
+//        servers.add()
        servers.add(server1);
 
         Server server2 = new Server("Mr. Reddy");
@@ -55,7 +56,7 @@ class Main {
         customer2.setServer(server);
         customer1.setServer(server);
 
-        Customer custumer = customers.get(0);
+        Customer customer = customers.get(0);
 
 
         //customer1.sayName();
@@ -66,12 +67,12 @@ class Main {
 
         customer1.setServer(server);
 
-
-        server.setCustomer(customer1);
-        server.takeOrder();
+        server1.sayName();
+        server1.setCustomer(customer1);
+        server1.takeOrder();
         customer1.placeOrder();
-        server.setCustomer(customer1);
-        server.prepareOrder();
+        server1.setCustomer(customer1);
+        server1.prepareOrder();
         //drink1.drinkGiven();
         server1.announceOrder();
         drink1.custumerOrder();

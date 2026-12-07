@@ -1,6 +1,6 @@
 public class Server extends InStore {
     // Fields
-    private String serverName;
+
     private boolean orderTaken = false;
     private float moneyInRegister;
     private int numberOfOrders;
@@ -8,7 +8,7 @@ public class Server extends InStore {
     private Customer customer;
 
     public Server(String serverName) {
-        this.serverName = serverName;
+        this.name = serverName;
     }
 
 
@@ -17,7 +17,7 @@ public class Server extends InStore {
     }
     void takeOrder() {
         setOrderTaken(true);
-        System.out.println(getServerName() + " says" + getCustomer().getCustomerName() + ": What would you like to order");
+        System.out.println(getServerName() + " says " + getCustomer().getCustomerName() + ": What would you like to order");
     }
     void prepareOrder() {
         System.out.println(getCustomer().getCustomerName() + "'s Order is being prepared");
@@ -30,7 +30,7 @@ public class Server extends InStore {
     void argueOrder() {
         System.out.println(getCustomer().getCustomerName() + " says: " + getServerName() + " THIS COFFEE IS TERRIBLE! HOW DARE YOU GIVE ME WHOLE MILK!");
         System.out.println(getCustomer().getCustomerName() + " says: " + getServerName() + " How are you going to fix this!");
-        System.out.println(getServerName() + " says: " + " You know what! IM QUITTING");
+        System.out.println(getServerName() + " says: " + "You know what! IM QUITTING");
 
 
     }
@@ -40,11 +40,11 @@ public class Server extends InStore {
     }
 
     public String getServerName() {
-        return serverName;
+        return name;
     }
 
     public void setServerName(String serverName) {
-        this.serverName = serverName;
+        this.name = serverName;
     }
 
     public boolean isOrderTaken() {
