@@ -31,16 +31,10 @@ class Main {
 
         Customer customer2 = new Customer(" Elena");
         customer2.sayName();
-        //Customer customer = new Customer();
-        //customer.customerName ="ALex";
-       // customer.sayName();
+
         Server server1 = new Server("Mr. Hernandez");
-//        servers.add()
        servers.add(server1);
 
-        //Customer customer = new Customer();
-        //customer.customerName ="ALex";
-        // customer.sayName();
         Server server2 = new Server("Mr. Reddy");
 //        servers.add()
         servers.add(server2);
@@ -83,7 +77,9 @@ class Main {
         drink1.custumerOrder();
         server1.argueOrder();
         customer1.leaveStore();
+        customer1.slamsDoor();
         server1.leaveStore();
+
     }
 
 }

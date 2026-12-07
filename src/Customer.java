@@ -1,6 +1,5 @@
 public class Customer extends InStore{
     // Fields
-    private String customerName;
     private boolean hasOrdered;
     private Drink drink;
     private float moneyGiven;
@@ -8,7 +7,7 @@ public class Customer extends InStore{
     private Server server;
 
     public Customer(String customerName) {
-        this.customerName = customerName;
+        this.name = customerName;
     }
     //int numberOfCustomers;
 
@@ -34,11 +33,11 @@ public class Customer extends InStore{
     }
 
     public String getCustomerName() {
-        return customerName;
+        return name;
     }
 
     public void setCustomerName(String customerName) {
-        this.customerName = customerName;
+        this.name = customerName;
     }
 
     public boolean isHasOrdered() {
