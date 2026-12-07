@@ -1,4 +1,4 @@
-public class Server {
+public class Server extends InStore {
     // Fields
     private String serverName;
     private boolean orderTaken = false;
